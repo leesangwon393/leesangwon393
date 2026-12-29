@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Sangwon Lee</title>
+  <desc id="desc">AI agents, data pipelines, and computer vision</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#10283B"/>
+      <stop offset="1" stop-color="#10182D"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#98EDDA" stroke-opacity=".10"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1200" height="280" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="280" fill="url(#background)"/>
+    <rect x="768" width="432" height="280" fill="url(#grid)"/>
+    <path d="M813 102h66l51 46h74l50-46h69M813 188h66l51-40m74 0 50 45h69" fill="none" stroke="#69CFB9" stroke-width="2" opacity=".72"/>
+    <g fill="#132A3C" stroke="#8EEAD4" stroke-width="2">
+      <circle cx="813" cy="102" r="6"/><circle cx="813" cy="188" r="6"/>
+      <circle cx="930" cy="148" r="7"/><circle cx="1004" cy="148" r="7"/>
+      <circle cx="1123" cy="102" r="6"/><circle cx="1123" cy="193" r="6"/>
+    </g>
+    <path d="M65 56h46" stroke="#86E3CC" stroke-width="4" stroke-linecap="round"/>
+    <text x="62" y="145" fill="#F4F9FC" font-size="70" font-weight="700" font-family="Arial, Helvetica, sans-serif">Sangwon Lee</text>
+    <text x="66" y="201" fill="#BCEBDF" font-size="29" font-family="Arial, Helvetica, sans-serif">AI agents  /  Data pipelines  /  Computer vision</text>
+  </g>
+</svg>
